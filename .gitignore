@@ -1,0 +1,16 @@
+# Environments
+.env
+venv/
+__pycache__/
+
+# Node
+node_modules/
+dist/
+
+# Project specifics
+chroma_db/
+uploads/
+
+# OS generated
+.DS_Store
+Thumbs.db
